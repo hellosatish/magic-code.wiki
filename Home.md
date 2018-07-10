@@ -1,9 +1,9 @@
 # ***Magic-Code***
- ![hello](/img/hello.png) 
+ ![hello](https://github.com/hellosatish/magic-code/blob/master/img/hello.png) 
 
 Need to create microservices with right set of tools and frameworks? Then **Magic-Code** is the framework to ease you out.
 ***Magic-Code*** provides a platform to generate scalable microservices using opinionated frameworks and tools, Latest features of different frameworks are stitched together to give you a jump start, So that you are focused on your business logic instead of figuring out which tools to use and how to enable them in your project.
-![Magic-Code architecture](http://crew.unaux.com/img/architecture.png)
+![Magic-Code architecture](https://github.com/hellosatish/magic-code/blob/master/img/)
 
 
 ## ** ***Magic-Code*** generated code features** 
@@ -84,11 +84,10 @@ Based on the inputs provided by you in ***Magic-Compose*** format the Magic-Code
 
 
 !!! tip "Say hello"
-    Need a new feature? Want to join developer community ? or just say hello to us on ***magic-code-team@nurosoft.com***.
+    Need a new feature? Want to join developer community ? or 
 
 
 
 !!! attention "Reach out to us"
-    Found any issues or want to report any bug, please feel free to email us at ***magic-code-support@nurosoft.com***.
+    Found any issues or want to report any bug, please feel free to email us 
 
-Last Updated On: 12-NOV-2017
